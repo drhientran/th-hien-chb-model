@@ -1,0 +1,13 @@
+# Python 3.12. Pinned to recent, mutually compatible releases.
+numpy>=1.26,<3
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+shap>=0.45
+matplotlib>=3.8
+statsmodels>=0.14
+# optional gradient-boosting learners used in the tournament (Table 2)
+lightgbm>=4.3
+xgboost>=2.0
+# optional: SMOTE was evaluated within training folds (not adopted)
+imbalanced-learn>=0.12

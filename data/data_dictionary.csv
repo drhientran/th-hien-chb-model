@@ -1,0 +1,21 @@
+variable,label,type,unit,role,definition
+AST,Aspartate aminotransferase,numeric,U/L,predictor,Serum AST at the surveillance visit
+GGT,Gamma-glutamyl transferase,numeric,U/L,predictor,Serum GGT at the surveillance visit
+qHBsAg,Quantitative HBsAg,numeric,IU/mL,predictor (raw),Serum HBsAg quantified with WHO IU/mL traceability
+qHBsAg_log10,Quantitative HBsAg (log10),numeric,log10 IU/mL,predictor (modelled),log10 transform of qHBsAg
+ARFI,ARFI elastography,numeric,kPa,predictor (17-var only),Liver stiffness by ARFI (median of >=10 valid acquisitions)
+FIB4,Fibrosis-4 index,numeric,unitless,predictor (17-var only),(age x AST)/(platelets x sqrt(ALT))
+platelets,Platelet count,numeric,10^9/L,predictor (17-var only),Platelet count
+age,Age,numeric,years,predictor (17-var only),Age at surveillance visit
+sex,Sex,categorical,M/F,predictor (17-var only),Biological sex
+BMI,Body mass index,numeric,kg/m^2,predictor (17-var only),Body mass index
+diabetes,Diabetes mellitus,binary,0/1,predictor (17-var only),History of diabetes
+hypertension,Hypertension,binary,0/1,predictor (17-var only),History of hypertension
+smoking,Smoking,binary,0/1,predictor (17-var only),Current/former smoking
+alcohol,Alcohol use,binary,0/1,predictor (17-var only),Significant alcohol use
+fhx_cirrhosis,Family history of cirrhosis,binary,0/1,predictor (17-var only),First-degree family history of cirrhosis
+fhx_hcc,Family history of HCC,binary,0/1,predictor (17-var only),First-degree family history of hepatocellular carcinoma
+hbv_duration,HBV infection duration,numeric,years,predictor (17-var only),Documented duration of chronic HBV infection
+ALT,Alanine aminotransferase,numeric,U/L,LABEL-DEFINING (excluded),Used only to derive the active-CHB label
+HBV_DNA,HBV DNA,numeric,IU/mL,LABEL-DEFINING (excluded),Used only to derive the active-CHB label
+active_chb,Active chronic hepatitis B,binary,0/1,outcome,ALT > sex-specific ULN AND HBV DNA >= 2000 IU/mL (EASL criteria)

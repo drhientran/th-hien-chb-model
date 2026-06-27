@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the manuscript and the archived repository."
+title: "The TH-Hien Model: machine learning with quantitative HBsAg and routine markers for active chronic hepatitis B"
+abstract: >-
+  Parsimonious, leakage-controlled diagnostic prediction model classifying active
+  HBeAg-negative chronic hepatitis B from AST, GGT and quantitative HBsAg.
+type: software
+authors:
+  - family-names: Huynh
+    given-names: Van Trung
+    orcid: "https://orcid.org/0009-0002-3792-7128"
+  - family-names: Thanh
+    given-names: Hoang Dinh
+    orcid: "https://orcid.org/0009-0004-1239-3961"
+  - family-names: Trinh
+    given-names: Nguyen Tran Tuyet
+    orcid: "https://orcid.org/0009-0007-0628-1260"
+  - family-names: Ngo
+    given-names: Hanh Thi Hong
+    orcid: "https://orcid.org/0000-0002-1133-4132"
+  - family-names: La
+    given-names: Thanh Nguyen Huy
+    orcid: "https://orcid.org/0009-0002-0562-2389"
+  - family-names: Tran
+    given-names: Kinh Thanh
+    orcid: "https://orcid.org/0009-0001-2106-7533"
+  - family-names: Ngo
+    given-names: Lua Thi
+    orcid: "https://orcid.org/0000-0001-6039-8557"
+  - family-names: Tran
+    given-names: Hien Huu
+    orcid: "https://orcid.org/0009-0007-5980-9372"
+license: MIT
+version: 1.0.0
+date-released: 2026-06-27
+# doi: 10.5281/zenodo.XXXXXXX   # <-- fill after the first Zenodo release
+# repository-code: https://github.com/<user>/th-hien-chb-model
+preferred-citation:
+  type: article
+  title: "Machine Learning With Quantitative HBsAg and Routine Markers for Active Chronic Hepatitis B: The TH-Hien Model"
+  journal: "World Journal of Hepatology"
+  year: 2026
+  authors:
+    - family-names: Huynh
+      given-names: Van Trung
+    - family-names: Tran
+      given-names: Hien Huu
